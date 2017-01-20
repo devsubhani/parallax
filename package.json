@@ -9,7 +9,7 @@
     "example": "examples"
   },
   "scripts": {
-    "build": "gulp"
+    "build": "node init && gulp"
   },
   "repository": {
     "type": "git",
